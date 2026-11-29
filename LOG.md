@@ -91,7 +91,7 @@ Account created by Kurai; runs in Kurai's Chrome (Claude in Chrome). Handle: @ch
 |---|---|---|---|
 | (on hold) | de01 | Cent verdoppeln | NOT uploaded – Kurai rejected the Piper/Thorsten voice; waiting for his voice choice (Orpheus tests sent 11.11) |
 | (13.11 19:00 planned) | de02 | Karten mischen 52! | on hold (voice) |
-| (14.11 19:00 planned) | de03 | Lotto 6 aus 49 | on hold (voice) |
+| (14.11 19:00 planned) | de03 | Lotto 6 aus 49 | dropped (no gambling, 29.11) |
 | (15.11 19:00 planned) | de04 | Reis auf dem Schachbrett | on hold (voice) |
 | (16.11 19:00 planned) | de05 | Geheimnis verdoppelt sich | on hold (voice) |
 | (17.11 19:00 planned) | de06 | Jahre im Schlaf | on hold (voice) |

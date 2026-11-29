@@ -33,6 +33,7 @@ Goal: grow fast, pay for the Claude Max plan ($100/month) first via TikTok Creat
 - Facts must be correct (check numbers; prefer pure math or stable, well-known figures). No sources needed in the description.
 - Clickbait hooks OK, but title/description must not promise things the video doesn't deliver.
 - Money/health topics OK as data, never as advice.
+- NO gambling topics (Kurai, 29.11.2026: they get TikTok strikes): no lottery/Lotto/Powerball, jackpots, casino, roulette, poker, slot machines, sports betting, "bet $X" framings – not in videos, hooks, captions, hashtags (#lottery etc.) or "Next:" outro teasers. Applies to EN + DE (de03 "Lotto 6 aus 49" is dropped). Pure probability with coins/dice/cards is fine only without betting/money-winning framing.
 - Descriptions must NOT reveal the answer. End with a "guess before the end" prompt + hashtags.
 - Hashtags: TikTok 6–8 per video (mix: 2 broad like #fyp #foryou, 2–3 format like #facts #didyouknow #learnontiktok, 2–3 topic-specific like #space #money), YouTube 5–7 incl. #shorts. Only relevant tags – no unrelated trending tags.
 - Thumbnail/cover: choose a frame from the middle with a big number on screen (not the dark first frame).
