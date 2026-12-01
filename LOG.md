@@ -62,8 +62,21 @@
 | 2026-11-30 | 59 | Light travel time Moon/Sun/Proxima (test: space) | p-XK3-TPIXQ (sched. 30.11 19:00, uploaded 25.11) | sched. 30.11 19:00 (tt59, 25 s) |
 | 2026-12-01 | 60 | 1 cent / $1 / $100 from everyone on Earth (money) | 2X-RbCiUd68 (sched. 01.12 12:00, uploaded 25.11) | sched. 01.12 12:00 (tt60, 25 s) |
 | 2026-12-01 | 61 | Atoms in your body, counting them (big numbers) | BMdAG3QmMw8 (sched. 01.12 19:00, uploaded 25.11) | sched. 01.12 19:00 (tt61, 25 s) |
-
-Next free slot: 2026-12-02 12:00 (then 2/day: 12:00 + 19:00).
+| 2026-12-02 | 62 | Go has more positions than atoms in the universe (big numbers) | hX2Knxa0ULM (sched. 02.12 12:00) | sched. 02.12 12:00 (tt62, 25 s) |
+| 2026-12-02 | 63 | $1 for every step, 10,000 steps a day (money) | yuWSHq938BE (sched. 02.12 19:00) | sched. 02.12 19:00 (tt63, 25 s) |
+| 2026-12-03 | 64 | Visiting every Minecraft seed (big numbers) | ACb93ipogAo (sched. 03.12 12:00) | sched. 03.12 12:00 (tt64, 25 s) |
+| 2026-12-03 | 65 | Ants per human (test: animals) | cGQlPpxd2xA (sched. 03.12 19:00) | sched. 03.12 19:00 (tt65, 25 s) |
+| 2026-12-04 | 66 | Everyone on Earth shakes hands with everyone (big numbers) | CBdDzmEUmBI (sched. 04.12 12:00) | sched. 04.12 12:00 (tt66, 25 s) |
+| 2026-12-04 | 67 | $1 for every word you say (money) | oRIDk8fKxJ4 (sched. 04.12 19:00) | sched. 04.12 19:00 (tt67, 25 s) |
+| 2026-12-05 | 68 | Shuffle orders of a 20-song playlist (big numbers) | V1c970vO2g0 (sched. 05.12 12:00) | sched. 05.12 12:00 (tt68, 25 s) |
+| 2026-12-05 | 69 | Walking around the Earth / to the Moon (test: geography) | d2FTB4J4CZ4 (sched. 05.12 19:00) | sched. 05.12 19:00 (tt69, 25 s) |
+| 2026-12-06 | 70 | A new pizza topping combo every day (big numbers) | fNePFzy6Fd0 (sched. 06.12 12:00) | sched. 06.12 12:00 (tt70, 25 s) |
+| 2026-12-06 | 71 | Guessing every answer on a multiple-choice test (big numbers/odds) | YT pending (daily limit, follow-up 02.12) – slot 06.12 19:00 | sched. 06.12 19:00 (tt71, 25 s) |
+| 2026-12-07 | 72 | How many different photos are possible (big numbers) | YT pending (daily limit, follow-up 02.12) – slot 07.12 12:00 | sched. 07.12 12:00 (tt72, 25 s) |
+| 2026-12-07 | 73 | $1 every time you blink (money) | YT pending (daily limit, follow-up 02.12) – slot 07.12 19:00 | sched. 07.12 19:00 (tt73, 25 s) |
+| 2026-12-08 | 74 | Rolling 10 dice until all sixes (big numbers/odds) | YT pending (daily limit, follow-up 02.12) – slot 08.12 12:00 | sched. 08.12 12:00 (tt74, 25 s) |
+| 2026-12-08 | 75 | How many Earths fit inside the Sun (test: space) | YT pending (daily limit, follow-up 02.12) – slot 08.12 19:00 | sched. 08.12 19:00 (tt75, 25 s) |
+Next free slot: 2026-12-09 12:00 (then 2/day: 12:00 + 19:00).
 
 
 ## Weekly review (2026-11-24)
@@ -98,6 +111,7 @@ Account created by Kurai; runs in Kurai's Chrome (Claude in Chrome). Handle: @ch
 
 (2026-11-17 weekly run: no new German cuts made/uploaded – German voice still not approved by Kurai.)
 (2026-11-24 weekly run: same – no German cuts, voice still not approved.)
+(2026-12-01 weekly run: same – no German cuts, voice still not approved; Next free slot DE unchanged.)
 
 Next free slot DE: 2026-11-18 12:00 (then 2/day: 12:00 + 19:00, same as English).
 
