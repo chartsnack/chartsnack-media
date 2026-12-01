@@ -137,3 +137,13 @@ Append one line per published video to `LOG.md`: date, ep, topic, YouTube id, Ti
 - tools/pub.sh now uses `git pull --rebase --autostash` (failed before when other files were modified, and silently skipped the push).
 - queue/yt_pending.json holds title/desc/slot for YouTube uploads postponed by the daily limit (used by the follow-up task).
 - Direct queue: ep36–39 were never posted (their slots 20./21.11 passed) → re-slotted to 26.11/27.11 16:45 + 20:00.
+
+## Learnings (2026-12-01, weekly run)
+- The session's checkout can start in DETACHED HEAD: pub.sh's pull then fails ("not currently on a branch") and nothing is pushed. pub.sh now aborts on detached HEAD; fix with `git branch -f main HEAD && git checkout main` (only if HEAD contains main) before publishing. Always check `git log origin/main -1` after the first push.
+- add_repo may not exist as a tool – the repo is then already cloned at /home/claude/chartsnack-media; just `git pull`.
+- TikTok Studio cannot fetch raw.githubusercontent.com (CSP) → pass captions as literals in the batch; YouTube Studio can (window.META from queue/week_*.json, M('NN')).
+- Per-week metadata (titles, descriptions, captions, tags, slots) lives in queue/week_YYYY-MM-DD.json; yt_pending.json is generated from it for the limit follow-up.
+- tt_helpers.js now has ttCount/ttV/ttFin: per TikTok video = 1 browser_batch (Hochladen click, inject+caption, 7 hashtag types, ttSched) + ttPlan() + ttFin('HH:MM,YYYY-MM-DD'). 14 TikToks + 9 YouTube in ~25 min; rendering ~1 min per episode (yt+tt) in a background loop.
+- Before planning, grep episodes/*.py + LOG.md for the topic: ep36 (handshakes, never posted) was nearly duplicated by ep66 → ep36 marked skipped.
+- Gambling-adjacent uploads (poker royal flush 28.11, coin-flip "bet $1" 24.11) stay stuck in TikTok review as "Nur ich" – confirms the no-gambling rule; avoid "bet"/poker/casino framing entirely, plain dice/coins only.
+- Direct queue (queue/direct.json) had run empty after 27.11 – the weekly run must refill it (14 entries, 16:45 + 20:00) every week, with tt_url pre-uploaded.

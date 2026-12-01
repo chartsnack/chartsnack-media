@@ -79,6 +79,13 @@
 Next free slot: 2026-12-09 12:00 (then 2/day: 12:00 + 19:00).
 
 
+## Weekly review (2026-12-01)
+- YouTube 28 d: 8,703 views, 28.5 h watch time, +5–6 subs (5 total shown in Studio); Shorts 31.6 % viewed vs 68.4 % swiped; 89 % from the Shorts feed. But only 67 views in the last 48 h – reach has collapsed.
+- YouTube this week: combinatorics still the only winners – chess 886, Rubik 633 (older), briefcase 206, coin flip 158, poker 148, seating 125, password 78, googol 70; all money comparisons 7–28 views; tests (Earth year 24, T. rex 3, light 1, work hours 2) dead; 29.11–01.12 uploads stuck at 0–8 views.
+- TikTok EN: flat ~500–730 views per post (googol 525 views but 12 comments = best engagement; 1 cent/s 723 / 19 likes); newest 01.12 posts 77–191 after hours. Poker (28.11) and coin-flip (24.11) stuck in "Inhalt wird überprüft" / Nur ich – gambling-adjacent topics get held back (matches the no-gambling rule).
+- TikTok DE: still 0 posts (German voice not approved) – no comparison possible.
+- Plan this week: 8 combinatorics/big numbers (Go, Minecraft seeds, handshakes, playlist shuffle, pizza toppings, guessing a test, every photo, 10 dice), 3 money ($1 per step/word/blink), 3 tests (ants, walking around Earth, Earths in the Sun).
+
 ## Weekly review (2026-11-24)
 - YouTube 28 d: 6,818 views, 23.3 h watch time, +5 subs (5 total); 1,129 views in last 48 h. Shorts: 29.9 % viewed vs 70.1 % swiped; 91 % of views from the Shorts feed.
 - YouTube this week: combinatorics/"how many possible" topics win big – Rubik's Cube 632, chess games 375, briefcase 140; most money comparisons only 9–54 views ($100k salary 54, $1 per heartbeat 16, $1T at $1M/day 9); body/time tests 6–41.

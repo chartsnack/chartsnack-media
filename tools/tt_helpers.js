@@ -23,3 +23,7 @@ window.ttWaitOk=async()=>{for(let i=0;i<20;i++){ if(/Keine Probleme gefunden/.te
 // --- direct publishing (since 2026-11-19): after caption + hashtags call ttPost(); if it returns 'check-dialog', call ttWaitOk() and ttPost() again.
 window.ttPost=async()=>{ for(let i=0;i<30;i++){ const b=[...document.querySelectorAll('button')].find(b=>b.innerText.trim()=='Veröffentlichen'); if(b&&!b.disabled&&b.getAttribute('aria-disabled')!=='true'){ b.click(); break;} await sleep(1000);} await sleep(4000);
  const t=document.body.innerText; if(/Weiter und veröffentlichen/.test(t)){ const j=[...document.querySelectorAll('button')].find(b=>b.innerText.trim()=='Jetzt veröffentlichen'); if(j){ j.click(); await sleep(5000); return 'posted-now:'+location.pathname;} [...document.querySelectorAll('button')].find(b=>b.innerText.trim()=='Abbrechen')?.click(); return 'check-dialog';} return location.pathname;};
+// --- 2026-12-01: ttCount() = number of '#' in the caption; ttFin('HH:MM,YYYY-MM-DD') = wait for the check, verify date/time (sorted, comma-joined) and click Planen again.
+window.ttCount=()=>(document.querySelector('[contenteditable=true]').innerText.match(/#/g)||[]).length;
+window.ttV=()=>[...document.querySelectorAll('input')].filter(i=>/\d{4}-\d{2}-\d{2}|\d{2}:\d{2}/.test(i.value)).map(i=>i.value).sort().join();
+window.ttFin=async(exp)=>{const ok=await ttWaitOk(); const v=ttV(); return [ok, v, v==exp? await ttPlan():'MISMATCH'];};
