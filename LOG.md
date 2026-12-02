@@ -77,6 +77,7 @@
 | 2026-12-08 | 74 | Rolling 10 dice until all sixes (big numbers/odds) | YT pending (daily limit, follow-up 02.12) – slot 08.12 12:00 | sched. 08.12 12:00 (tt74, 25 s) |
 | 2026-12-08 | 75 | How many Earths fit inside the Sun (test: space) | YT pending (daily limit, follow-up 02.12) – slot 08.12 19:00 | sched. 08.12 19:00 (tt75, 25 s) |
 | 2026-12-02 | 76 | 15-puzzle positions (big numbers) | 4dK2zgxFSdU (public 16:45) | public 16:45 (tt76, 25 s) |
+| 2026-12-02 | 77 | Soccer field covered in $100 bills (money) | YT pending (daily upload limit at 20:00, draft may remain) | public 20:00 (tt77, 25 s) |
 Next free slot: 2026-12-09 12:00 (then 2/day: 12:00 + 19:00).
 
 
