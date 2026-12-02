@@ -147,3 +147,4 @@ Append one line per published video to `LOG.md`: date, ep, topic, YouTube id, Ti
 - Before planning, grep episodes/*.py + LOG.md for the topic: ep36 (handshakes, never posted) was nearly duplicated by ep66 → ep36 marked skipped.
 - Gambling-adjacent uploads (poker royal flush 28.11, coin-flip "bet $1" 24.11) stay stuck in TikTok review as "Nur ich" – confirms the no-gambling rule; avoid "bet"/poker/casino framing entirely, plain dice/coins only.
 - Direct queue (queue/direct.json) had run empty after 27.11 – the weekly run must refill it (14 entries, 16:45 + 20:00) every week, with tt_url pre-uploaded.
+- YouTube daily limit is a ROLLING ~24 h window that includes direct posts: 9 weekly-run uploads on 01.12 ~22:20–23:00 + direct 16:45 on 02.12 = 10 → the 20:00 direct post on 02.12 hit "Upload-Limit". After 22:40 on 02.12 uploads worked again (5 follow-up + late ep77). Rule: weekly run uploads max 8 YouTube on Tuesday night if direct posts are running the next day.

@@ -301,7 +301,7 @@
  {
   "slot": "2026-12-02 20:00",
   "ep": "77",
-  "status": "tt_posted_yt_pending",
+  "status": "posted",
   "topic": "Soccer field covered in $100 bills (money)",
   "yt_title": "Cover a SOCCER FIELD in $100 bills. How much money is that? ⚽💵 #shorts",
   "yt_desc": "One square meter, a whole room, then an entire soccer field – all covered in $100 bills. How much money lies on the grass? Guess before the end. 👇\n\nA new chart snack every day – subscribe so you don't miss the next one.\n\n#shorts #money #soccer #football #math #facts",
@@ -317,7 +317,8 @@
   ],
   "tt_url": "https://res.cloudinary.com/lxthmsnt/video/upload/v1796162214/tt77.mp4",
   "tt_posted_at": "2026-12-02 20:00",
-  "note": "YouTube daily upload limit reached 02.12 ~20:00 (draft may remain in Studio); upload ep77 to YouTube (public) once the limit resets"
+  "yt_id": "zDqpkYRKyxY",
+  "posted_at": "2026-12-02 22:55 (YouTube late, TikTok 20:00)"
  },
  {
   "slot": "2026-12-03 16:45",

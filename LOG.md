@@ -71,13 +71,13 @@
 | 2026-12-05 | 68 | Shuffle orders of a 20-song playlist (big numbers) | V1c970vO2g0 (sched. 05.12 12:00) | sched. 05.12 12:00 (tt68, 25 s) |
 | 2026-12-05 | 69 | Walking around the Earth / to the Moon (test: geography) | d2FTB4J4CZ4 (sched. 05.12 19:00) | sched. 05.12 19:00 (tt69, 25 s) |
 | 2026-12-06 | 70 | A new pizza topping combo every day (big numbers) | fNePFzy6Fd0 (sched. 06.12 12:00) | sched. 06.12 12:00 (tt70, 25 s) |
-| 2026-12-06 | 71 | Guessing every answer on a multiple-choice test (big numbers/odds) | YT pending (daily limit, follow-up 02.12) – slot 06.12 19:00 | sched. 06.12 19:00 (tt71, 25 s) |
-| 2026-12-07 | 72 | How many different photos are possible (big numbers) | YT pending (daily limit, follow-up 02.12) – slot 07.12 12:00 | sched. 07.12 12:00 (tt72, 25 s) |
-| 2026-12-07 | 73 | $1 every time you blink (money) | YT pending (daily limit, follow-up 02.12) – slot 07.12 19:00 | sched. 07.12 19:00 (tt73, 25 s) |
-| 2026-12-08 | 74 | Rolling 10 dice until all sixes (big numbers/odds) | YT pending (daily limit, follow-up 02.12) – slot 08.12 12:00 | sched. 08.12 12:00 (tt74, 25 s) |
-| 2026-12-08 | 75 | How many Earths fit inside the Sun (test: space) | YT pending (daily limit, follow-up 02.12) – slot 08.12 19:00 | sched. 08.12 19:00 (tt75, 25 s) |
+| 2026-12-06 | 71 | Guessing every answer on a multiple-choice test (big numbers/odds) | iaXMpxa2xvw (sched. 06.12 19:00, uploaded 02.12) | sched. 06.12 19:00 (tt71, 25 s) |
+| 2026-12-07 | 72 | How many different photos are possible (big numbers) | eNVk82dbk34 (sched. 07.12 12:00, uploaded 02.12) | sched. 07.12 12:00 (tt72, 25 s) |
+| 2026-12-07 | 73 | $1 every time you blink (money) | A72MApAQAjQ (sched. 07.12 19:00, uploaded 02.12) | sched. 07.12 19:00 (tt73, 25 s) |
+| 2026-12-08 | 74 | Rolling 10 dice until all sixes (big numbers/odds) | eokb2gECZZ4 (sched. 08.12 12:00, uploaded 02.12) | sched. 08.12 12:00 (tt74, 25 s) |
+| 2026-12-08 | 75 | How many Earths fit inside the Sun (test: space) | r049ciPjwxw (sched. 08.12 19:00, uploaded 02.12) | sched. 08.12 19:00 (tt75, 25 s) |
 | 2026-12-02 | 76 | 15-puzzle positions (big numbers) | 4dK2zgxFSdU (public 16:45) | public 16:45 (tt76, 25 s) |
-| 2026-12-02 | 77 | Soccer field covered in $100 bills (money) | YT pending (daily upload limit at 20:00, draft may remain) | public 20:00 (tt77, 25 s) |
+| 2026-12-02 | 77 | Soccer field covered in $100 bills (money) | zDqpkYRKyxY (public 02.12 ~22:55, late – limit at 20:00) | public 20:00 (tt77, 25 s) |
 Next free slot: 2026-12-09 12:00 (then 2/day: 12:00 + 19:00).
 
 
