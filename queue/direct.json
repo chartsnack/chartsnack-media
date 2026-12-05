@@ -399,7 +399,7 @@
  {
   "slot": "2026-12-05 16:45",
   "ep": "82",
-  "status": "ready",
+  "status": "posted",
   "topic": "All planets between Earth and Moon (test: space)",
   "yt_title": "Could ALL the planets fit between Earth and the Moon? 🪐🌕 #shorts",
   "yt_desc": "Line up Mercury, Venus, Mars, Jupiter, Saturn, Uranus and Neptune side by side. Do they fit in the gap between Earth and the Moon? Guess before the end. 👇\n\nA new chart snack every day – subscribe so you don't miss the next one.\n\n#shorts #space #planets #moon #astronomy #facts",
@@ -413,7 +413,10 @@
    "#learnontiktok",
    "#fyp"
   ],
-  "tt_url": "https://res.cloudinary.com/lxthmsnt/video/upload/v1796162235/tt82.mp4"
+  "tt_url": "https://res.cloudinary.com/lxthmsnt/video/upload/v1796162235/tt82.mp4",
+  "yt_id": "SjA29gJyIYw",
+  "posted_at": "2026-12-05 16:43",
+  "tt_posted_at": "2026-12-05 16:44"
  },
  {
   "slot": "2026-12-05 20:00",
