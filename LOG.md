@@ -81,6 +81,7 @@
 | 2026-12-05 | 82 | All planets between Earth and Moon (test: space) | SjA29gJyIYw (public 16:45) | public 16:45 (tt82, 25 s) |
 | 2026-12-05 | 83 | Ways to climb stairs 1 or 2 steps (big numbers) | Dw0tcmM4tPk (public 20:00) | public 20:00 (tt83, 25 s) |
 | 2026-12-06 | 84 | Someone shares YOUR birthday (odds) | l7IXKOoCzfw (public 16:45) | public 16:45 (tt84, 25 s) |
+| 2026-12-06 | 85 | Stack of $100 bills to the Moon (money) | 0l2CShwJfsw (public 20:00) | public 20:00 (tt85, 25 s) |
 Next free slot: 2026-12-09 12:00 (then 2/day: 12:00 + 19:00).
 
 
