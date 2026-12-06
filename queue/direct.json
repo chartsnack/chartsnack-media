@@ -443,7 +443,7 @@
  {
   "slot": "2026-12-06 16:45",
   "ep": "84",
-  "status": "ready",
+  "status": "posted",
   "topic": "Someone shares YOUR birthday (odds)",
   "yt_title": "How many people until someone shares YOUR birthday? 🎂🤔 #shorts",
   "yt_desc": "One stranger, a room of people, and the famous birthday paradox – how many people do you need until someone has the same birthday as YOU? Guess before the end. 👇\n\nA new chart snack every day – subscribe so you don't miss the next one.\n\n#shorts #birthday #math #probability #paradox #facts",
@@ -457,7 +457,10 @@
    "#learnontiktok",
    "#fyp"
   ],
-  "tt_url": "https://res.cloudinary.com/lxthmsnt/video/upload/v1796162243/tt84.mp4"
+  "tt_url": "https://res.cloudinary.com/lxthmsnt/video/upload/v1796162243/tt84.mp4",
+  "yt_id": "l7IXKOoCzfw",
+  "posted_at": "2026-12-06 16:45",
+  "tt_posted_at": "2026-12-06 16:45"
  },
  {
   "slot": "2026-12-06 20:00",
