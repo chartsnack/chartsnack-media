@@ -9,7 +9,7 @@ build_ep("92", "age_on_planets", dict(
            dict(title="NEPTUNE", col=Y3, sub="1 year = 165 Earth years", big=lambda p: f"{0.18 * p:.2f} years old",
                 bars=[("Earth", "30", 1.0, DGREY, False), ("Neptune", "0.18 years", 0.02, Y3, True)], reveal="0.18 YEARS.", reveal_sub="You'll never have a Neptune birthday.")],
     recap=("Age 30 on Earth =", [("MERCURY", "124", Y1), ("MARS", "15.9", Y2), ("NEPTUNE", "0.18", Y3)], 64),
-    teaser="$1 = 1 millimeter. How far is $1 trillion?",
+    teaser="$1 = 1 mm. How far is $1T?",
     yt_vo=["You're thirty on Earth. How old are you on other planets?",
            "Mercury circles the Sun in eighty eight days. You'd be one hundred twenty four years old.",
            "A year on Mars lasts six hundred eighty seven days. You'd be not even sixteen.",
