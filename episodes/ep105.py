@@ -10,7 +10,7 @@ build_ep("105", "mattress_inflation", dict(
                 bars=[("Today", "$100", 1.0, DGREY, False), ("In 30 years", "buys $23", 0.23, Y3, True)], reveal="$23.", reveal_sub="Your $100 bill, shrunk.")],
     recap=("$100 after 30 years:", [("2%", "$55", Y1), ("3%", "$41", Y2), ("5%", "$23", Y3)], 64),
     teaser="How long is 10! seconds?",
-    yt_vo=["Hide one hundred dollars under your mattress. Worth what in thirty years?",
+    yt_vo=["Hide one hundred dollars under your mattress for thirty years.",
            "With two percent inflation a year, after thirty years it only buys what fifty five dollars buys today.",
            "With three percent: forty one dollars.",
            "With five percent inflation: just twenty three dollars. The bill still says one hundred, but it buys less than a quarter.",

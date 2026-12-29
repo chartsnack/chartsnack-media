@@ -104,6 +104,7 @@ Next free slot: 2027-01-06 12:00 (then 2/day: 12:00 + 19:00). (09.12–29.12 had
 - YouTube 28 d: 584 views, 1.5 h watch time, +0 subs (5 total); only 20 views in the last 48 h. Shorts 44.4 % viewed vs 55.6 % swiped; 61.6 % of views now from YouTube search, only 37.5 % from the Shorts feed (feed reach gone after 3 weeks without uploads). Top 28 d: pizza toppings 42, Minecraft seeds 40, googol 37, atoms 35, Go 31.
 - TikTok EN: last posts held up well – 1,600–1,900 views each for the 07./08.12 scheduled posts (dice 1,883, Earths in Sun 1,846, $1 per blink 1,705 / 18 likes); direct posts 430–520. Comments still rare (0–3).
 - TikTok DE: still 0 posts (German voice not approved by Kurai) – no comparison possible.
+- Direct queue (16:45 + 20:00) was empty → refilled with 12 new episodes ep96–ep107 for 31.12–05.01 (30.12 skipped so the 10 YouTube uploads of this run don't hit the rolling daily limit).
 - Plan this week: 8 ready episodes (combinatorics/big numbers + money + 2 tests) + 6 new: money ($1T in one day per second, $1 = 1 mm, change for $1), big numbers (city grid routes), tests (age on other planets, chessboard squares).
 
 ## Weekly review (2026-12-01)
