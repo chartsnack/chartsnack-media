@@ -9,7 +9,7 @@ build_ep("93", "dollar_millimeter", dict(
            dict(title="$1 TRILLION", col=Y3, sub="1 dollar = 1 mm", big=lambda p: f"{1000000 * p:,.0f} km",
                 bars=[("Earth to Moon", "384,400 km", 0.38, DGREY, False), ("$1 trillion", "1,000,000 km", 1.0, Y3, True)], reveal="1 MILLION KM.", reveal_sub="2.6 times the distance to the Moon.")],
     recap=("$1 = 1 mm:", [("$1M", "1 km", Y1), ("$1B", "1,000 km", Y2), ("$1T", "1M km", Y3)], 64),
-    teaser="How many ways to make $1 in coins?",
+    teaser="Ways to make $1 in coins?",
     yt_vo=["One dollar is one millimeter. How far is a trillion?",
            "One million dollars is one kilometer. A twelve minute walk.",
            "One billion dollars is one thousand kilometers. Ten hours on the highway.",
