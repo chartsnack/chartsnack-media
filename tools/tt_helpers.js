@@ -27,3 +27,19 @@ window.ttPost=async()=>{ for(let i=0;i<30;i++){ const b=[...document.querySelect
 window.ttCount=()=>(document.querySelector('[contenteditable=true]').innerText.match(/#/g)||[]).length;
 window.ttV=()=>[...document.querySelectorAll('input')].filter(i=>/\d{4}-\d{2}-\d{2}|\d{2}:\d{2}/.test(i.value)).map(i=>i.value).sort().join();
 window.ttFin=async(exp)=>{const ok=await ttWaitOk(); const v=ttV(); return [ok, v, v==exp? await ttPlan():'MISMATCH'];};
+// --- 2026-12-29: TikTok changed the schedule UI (no yyyy-mm-dd / hh:mm inputs any more; ttSched no longer works).
+// New: ttS2('30. Dezember 2026','19','00') -> radio value=schedule, date = .schedule-picker .Picker__trigger[0] -> button.DatePicker__day by aria-label
+// (calendar shows ~5 weeks incl. disabled past days; next month via the DatePicker's next button), time = trigger[1] -> .TimePicker__column buttons.
+// Returns the displayed values, e.g. "30. Dez. 2026 19:00". ttGo('30. Dez. 2026 19:00') verifies + Planen (+ cancel/wait/Planen again on the check dialog).
+window.ttS2=async(label,hh,mm)=>{ document.querySelector('input[type=radio][value=schedule]')?.click(); await sleep(1500);
+ [...document.querySelectorAll('button')].find(b=>b.innerText.trim()=='Erlauben')?.click(); await sleep(800);
+ let tr=()=>document.querySelectorAll('.schedule-picker .Picker__trigger');
+ tr()[0].click(); await sleep(1000);
+ const find=()=>[...document.querySelectorAll('button.DatePicker__day')].find(x=>(x.getAttribute('aria-label')||'').includes(' '+label));
+ let d=find(); if(!d){ const nx=[...document.querySelectorAll('button')].filter(b=>b.offsetParent&&/next|nächst|weiter/i.test((b.className||'')+' '+(b.getAttribute('aria-label')||''))&&b.closest('[class*=DatePicker]')); nx[0]?.click(); await sleep(1000); d=find(); }
+ if(!d) return 'NODAY'; d.click(); await sleep(1000);
+ tr()[1].click(); await sleep(1000);
+ const cols=document.querySelectorAll('.TimePicker__column'); const pk=async(c,v)=>{const o=[...cols[c].querySelectorAll('button.TimePicker__item')].find(b=>b.innerText.trim()==v); o.scrollIntoView({block:'center'}); await sleep(300); o.click(); await sleep(700);}; await pk(0,hh); await pk(1,mm);
+ document.body.click(); await sleep(600);
+ return [...document.querySelectorAll('.schedule-picker .Picker__value')].map(e=>e.innerText).join(' ');};
+window.ttGo=async(exp)=>{const v=()=>[...document.querySelectorAll('.schedule-picker .Picker__value')].map(e=>e.innerText).join(' '); if(v()!=exp) return ['MISMATCH',v()]; let r=await ttPlan(); if(r=='dialog-cancelled'){ await ttWaitOk(); if(v()!=exp) return ['MISMATCH2',v()]; r=await ttPlan(); } return r;};

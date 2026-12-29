@@ -82,8 +82,29 @@
 | 2026-12-05 | 83 | Ways to climb stairs 1 or 2 steps (big numbers) | Dw0tcmM4tPk (public 20:00) | public 20:00 (tt83, 25 s) |
 | 2026-12-06 | 84 | Someone shares YOUR birthday (odds) | l7IXKOoCzfw (public 16:45) | public 16:45 (tt84, 25 s) |
 | 2026-12-06 | 85 | Stack of $100 bills to the Moon (money) | 0l2CShwJfsw (public 20:00) | public 20:00 (tt85, 25 s) |
-Next free slot: 2026-12-09 12:00 (then 2/day: 12:00 + 19:00).
+| 2026-12-30 | 78 | 31 flavors, new cone every day (big numbers) | w9m_FjB1MMY (sched. 30.12 12:00) | sched. 30.12 12:00 (tt78, 25 s, uploaded 29.12) |
+| 2026-12-30 | 79 | Writing a googolplex (big numbers) | CkX4pJhHgIw (sched. 30.12 19:00) | sched. 30.12 19:00 (tt79, 25 s, uploaded 29.12) |
+| 2026-12-31 | 80 | Double your steps every day (big numbers) | d_GUDSO1VjE (sched. 31.12 12:00) | sched. 31.12 12:00 (tt80, 25 s, uploaded 29.12) |
+| 2026-12-31 | 81 | $1 per drop of water (money) | -CjPiP4YJdU (sched. 31.12 19:00) | sched. 31.12 19:00 (tt81, 25 s, uploaded 29.12) |
+| 2027-01-01 | 86 | Days since the year 1 (test: history) | ZS5ZKcyxAKo (sched. 01.01 12:00) | sched. 01.01 12:00 (tt86, 25 s, uploaded 29.12) |
+| 2027-01-01 | 87 | Every possible 5-letter word (big numbers) | w9JrNEDkxyE (sched. 01.01 19:00) | sched. 01.01 19:00 (tt87, 25 s, uploaded 29.12) |
+| 2027-01-02 | 88 | Meals in a lifetime (test: everyday life) | LifWDrmoDhU (sched. 02.01 12:00) | sched. 02.01 12:00 (tt88, 25 s, uploaded 29.12) |
+| 2027-01-02 | 89 | Letter shuffles of MISSISSIPPI (big numbers) | hnocglXQ-pM (sched. 02.01 19:00) | sched. 02.01 19:00 (tt89, 25 s, uploaded 29.12) |
+| 2027-01-03 | 90 | Spend $1M/$1B/$1T in one day – per second (money) | 0j9cWHnSk4M (sched. 03.01 12:00) | sched. 03.01 12:00 (tt90, 25 s) |
+| 2027-01-03 | 91 | Routes across a city grid (big numbers) | VLHVs1FM_7E (sched. 03.01 19:00) | sched. 03.01 19:00 (tt91, 25 s) |
+| 2027-01-04 | 92 | Your age on other planets (test: space) | PENDING – YouTube daily limit, follow-up 30.12 ~23:05 (sched. 04.01 12:00) | sched. 04.01 12:00 (tt92, 25 s) |
+| 2027-01-04 | 93 | $1 = 1 mm: $1M/$1B/$1T as distance (money) | PENDING – YouTube daily limit, follow-up 30.12 ~23:05 (sched. 04.01 19:00) | sched. 04.01 19:00 (tt93, 25 s) |
+| 2027-01-05 | 94 | Ways to make change for $1 (money/combinatorics) | PENDING – YouTube daily limit, follow-up 30.12 ~23:05 (sched. 05.01 12:00) | sched. 05.01 12:00 (tt94, 25 s) |
+| 2027-01-05 | 95 | Squares on a chessboard (test: puzzle) | PENDING – YouTube daily limit, follow-up 30.12 ~23:05 (sched. 05.01 19:00) | sched. 05.01 19:00 (tt95, 25 s) |
+Next free slot: 2027-01-06 12:00 (then 2/day: 12:00 + 19:00). (09.12–29.12 had no posts: weekly runs 08./15./22.12 did not happen.)
 
+
+## Weekly review (2026-12-29)
+- Gap: nothing was posted since 08.12 (scheduled) / 06.12 (direct) – the weekly runs of 08./15./22.12 left no trace and the direct queue only had past slots. ep78–81 + ep86–89 (rendered for the direct queue, never posted) were moved into the scheduled slots 30.12–02.01.
+- YouTube 28 d: 584 views, 1.5 h watch time, +0 subs (5 total); only 20 views in the last 48 h. Shorts 44.4 % viewed vs 55.6 % swiped; 61.6 % of views now from YouTube search, only 37.5 % from the Shorts feed (feed reach gone after 3 weeks without uploads). Top 28 d: pizza toppings 42, Minecraft seeds 40, googol 37, atoms 35, Go 31.
+- TikTok EN: last posts held up well – 1,600–1,900 views each for the 07./08.12 scheduled posts (dice 1,883, Earths in Sun 1,846, $1 per blink 1,705 / 18 likes); direct posts 430–520. Comments still rare (0–3).
+- TikTok DE: still 0 posts (German voice not approved by Kurai) – no comparison possible.
+- Plan this week: 8 ready episodes (combinatorics/big numbers + money + 2 tests) + 6 new: money ($1T in one day per second, $1 = 1 mm, change for $1), big numbers (city grid routes), tests (age on other planets, chessboard squares).
 
 ## Weekly review (2026-12-01)
 - YouTube 28 d: 8,703 views, 28.5 h watch time, +5–6 subs (5 total shown in Studio); Shorts 31.6 % viewed vs 68.4 % swiped; 89 % from the Shorts feed. But only 67 views in the last 48 h – reach has collapsed.
@@ -125,6 +146,7 @@ Account created by Kurai; runs in Kurai's Chrome (Claude in Chrome). Handle: @ch
 (2026-11-17 weekly run: no new German cuts made/uploaded – German voice still not approved by Kurai.)
 (2026-11-24 weekly run: same – no German cuts, voice still not approved.)
 (2026-12-01 weekly run: same – no German cuts, voice still not approved; Next free slot DE unchanged.)
+(2026-12-29 weekly run: same – no German cuts (voice still not approved); @chartsnackde still logged in in Chrome, 0 posts.)
 
 Next free slot DE: 2026-11-18 12:00 (then 2/day: 12:00 + 19:00, same as English).
 

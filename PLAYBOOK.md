@@ -148,3 +148,9 @@ Append one line per published video to `LOG.md`: date, ep, topic, YouTube id, Ti
 - Gambling-adjacent uploads (poker royal flush 28.11, coin-flip "bet $1" 24.11) stay stuck in TikTok review as "Nur ich" – confirms the no-gambling rule; avoid "bet"/poker/casino framing entirely, plain dice/coins only.
 - Direct queue (queue/direct.json) had run empty after 27.11 – the weekly run must refill it (14 entries, 16:45 + 20:00) every week, with tt_url pre-uploaded.
 - YouTube daily limit is a ROLLING ~24 h window that includes direct posts: 9 weekly-run uploads on 01.12 ~22:20–23:00 + direct 16:45 on 02.12 = 10 → the 20:00 direct post on 02.12 hit "Upload-Limit". After 22:40 on 02.12 uploads worked again (5 follow-up + late ep77). Rule: weekly run uploads max 8 YouTube on Tuesday night if direct posts are running the next day.
+
+## Learnings (2026-12-29, weekly run)
+- The repo showed no activity 13.–29.12 (weekly runs 08./15./22.12 never ran or never pushed) → "Next free slot" was 3 weeks in the past. Rule: if Next free slot is in the past, start at the next future slot; check Studios first. Rendered-but-unposted episodes in queue/direct.json (status ready, slot passed) can be reused for scheduled slots.
+- TikTok Studio has a NEW schedule UI: date/time are custom pickers (.schedule-picker .Picker__trigger), no inputs any more → old ttSched fails ("Cannot read properties of undefined"). Use ttS2(label,hh,mm) + ttGo(expected) from tools/tt_helpers.js. Batch per video: [ttGo(previous), click "Hochladen" via JS + ttInject + ttCaption, 7 hashtag types, ttCount + ttS2]. 14 TikToks in ~20 min.
+- The TikTok content list is virtualized (only ~10 rows in the DOM) – scroll to verify all scheduled rows; the "Beiträge N" counter lags.
+- YouTube: 10 scheduled uploads in one session worked again (22:15–22:35); stopped at 10 to stay under the daily limit, remaining 4 via follow-up the next night.
