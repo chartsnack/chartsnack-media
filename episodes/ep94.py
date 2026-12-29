@@ -9,7 +9,7 @@ build_ep("94", "change_for_a_dollar", dict(
            dict(title="1 DOLLAR", col=Y3, sub="1c, 5c, 10c, 25c, 50c", big=lambda p: f"{292 * p:.0f} ways",
                 bars=[("25 cents", "13", 0.045, DGREY, False), ("1 dollar", "292 ways", 1.0, Y3, True)], reveal="292 WAYS.", reveal_sub="293 if you count the $1 coin.")],
     recap=("Ways to make change:", [("10c", "4", Y1), ("25c", "13", Y2), ("$1", "292", Y3)], 64),
-    teaser="How many squares on a chessboard?",
+    teaser="Squares on a chessboard?",
     yt_vo=["Pennies, nickels, dimes, quarters. How many ways to make one dollar?",
            "Ten cents: just four ways. A dime, two nickels, a nickel and five pennies, or ten pennies.",
            "A quarter: thirteen different ways. Already hard to keep track.",
