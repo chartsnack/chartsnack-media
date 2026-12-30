@@ -92,10 +92,10 @@
 | 2027-01-02 | 89 | Letter shuffles of MISSISSIPPI (big numbers) | hnocglXQ-pM (sched. 02.01 19:00) | sched. 02.01 19:00 (tt89, 25 s, uploaded 29.12) |
 | 2027-01-03 | 90 | Spend $1M/$1B/$1T in one day – per second (money) | 0j9cWHnSk4M (sched. 03.01 12:00) | sched. 03.01 12:00 (tt90, 25 s) |
 | 2027-01-03 | 91 | Routes across a city grid (big numbers) | VLHVs1FM_7E (sched. 03.01 19:00) | sched. 03.01 19:00 (tt91, 25 s) |
-| 2027-01-04 | 92 | Your age on other planets (test: space) | PENDING – YouTube daily limit, follow-up 30.12 ~23:05 (sched. 04.01 12:00) | sched. 04.01 12:00 (tt92, 25 s) |
-| 2027-01-04 | 93 | $1 = 1 mm: $1M/$1B/$1T as distance (money) | PENDING – YouTube daily limit, follow-up 30.12 ~23:05 (sched. 04.01 19:00) | sched. 04.01 19:00 (tt93, 25 s) |
-| 2027-01-05 | 94 | Ways to make change for $1 (money/combinatorics) | PENDING – YouTube daily limit, follow-up 30.12 ~23:05 (sched. 05.01 12:00) | sched. 05.01 12:00 (tt94, 25 s) |
-| 2027-01-05 | 95 | Squares on a chessboard (test: puzzle) | PENDING – YouTube daily limit, follow-up 30.12 ~23:05 (sched. 05.01 19:00) | sched. 05.01 19:00 (tt95, 25 s) |
+| 2027-01-04 | 92 | Your age on other planets (test: space) | kRMgd5vBQP0 (sched. 04.01 12:00, uploaded 30.12) | sched. 04.01 12:00 (tt92, 25 s) |
+| 2027-01-04 | 93 | $1 = 1 mm: $1M/$1B/$1T as distance (money) | S5fjP_0K230 (sched. 04.01 19:00, uploaded 30.12) | sched. 04.01 19:00 (tt93, 25 s) |
+| 2027-01-05 | 94 | Ways to make change for $1 (money/combinatorics) | VSiygC36B4c (sched. 05.01 12:00, uploaded 30.12) | sched. 05.01 12:00 (tt94, 25 s) |
+| 2027-01-05 | 95 | Squares on a chessboard (test: puzzle) | 6G1t8VmQJ4w (sched. 05.01 19:00, uploaded 30.12) | sched. 05.01 19:00 (tt95, 25 s) |
 Next free slot: 2027-01-06 12:00 (then 2/day: 12:00 + 19:00). (09.12–29.12 had no posts: weekly runs 08./15./22.12 did not happen.)
 
 
