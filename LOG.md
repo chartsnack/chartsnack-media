@@ -96,6 +96,7 @@
 | 2027-01-04 | 93 | $1 = 1 mm: $1M/$1B/$1T as distance (money) | S5fjP_0K230 (sched. 04.01 19:00, uploaded 30.12) | sched. 04.01 19:00 (tt93, 25 s) |
 | 2027-01-05 | 94 | Ways to make change for $1 (money/combinatorics) | VSiygC36B4c (sched. 05.01 12:00, uploaded 30.12) | sched. 05.01 12:00 (tt94, 25 s) |
 | 2027-01-05 | 95 | Squares on a chessboard (test: puzzle) | 6G1t8VmQJ4w (sched. 05.01 19:00, uploaded 30.12) | sched. 05.01 19:00 (tt95, 25 s) |
+| 2026-12-31 | 96 | Max pizza pieces with straight cuts (big numbers) | 086avXbG5t0 (public 16:45) | public 16:45 (tt96, 25 s) |
 Next free slot: 2027-01-06 12:00 (then 2/day: 12:00 + 19:00). (09.12–29.12 had no posts: weekly runs 08./15./22.12 did not happen.)
 
 
