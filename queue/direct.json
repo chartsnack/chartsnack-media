@@ -612,7 +612,7 @@
   {
     "slot": "2027-01-01 16:45",
     "ep": "98",
-    "status": "ready",
+    "status": "posted",
     "topic": "Sum of 1 to 100 / 1M / 1B (big numbers)",
     "yt_title": "Add up EVERY number from 1 to a BILLION. What's the total? ➕🤯 #shorts",
     "yt_desc": "1 to 100, 1 to a million, 1 to a billion – there's a famous shortcut. What's the total? Guess before the end. 👇\n\nA new chart snack every day – subscribe so you don't miss the next one.\n\n#shorts #math #gauss #bignumbers #mathtrick #facts",
@@ -626,7 +626,9 @@
       "#mindblown",
       "#fyp"
     ],
-    "tt_url": "https://res.cloudinary.com/lxthmsnt/video/upload/v1798580770/tt98.mp4"
+    "tt_url": "https://res.cloudinary.com/lxthmsnt/video/upload/v1798580770/tt98.mp4",
+    "yt_id": "iFq4L8qx6g8",
+    "posted_at": "2027-01-01 16:47 Europe/Berlin"
   },
   {
     "slot": "2027-01-01 20:00",
