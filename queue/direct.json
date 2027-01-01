@@ -633,7 +633,7 @@
   {
     "slot": "2027-01-01 20:00",
     "ep": "102",
-    "status": "ready",
+    "status": "posted",
     "topic": "Leap day birthdays (test: calendar)",
     "yt_title": "Born on FEBRUARY 29? How many REAL birthdays do you get? 🎂📅 #shorts",
     "yt_desc": "The odds, how many people share it – and how many real birthdays a leap day baby has by age 80. Guess before the end. 👇\n\nA new chart snack every day – subscribe so you don't miss the next one.\n\n#shorts #leapyear #birthday #calendar #math #facts",
@@ -647,7 +647,9 @@
       "#learnontiktok",
       "#fyp"
     ],
-    "tt_url": "https://res.cloudinary.com/lxthmsnt/video/upload/v1798581134/tt102.mp4"
+    "tt_url": "https://res.cloudinary.com/lxthmsnt/video/upload/v1798581134/tt102.mp4",
+    "yt_id": "LQS-p9n8YmM",
+    "posted_at": "2027-01-01 20:04 Europe/Berlin"
   },
   {
     "slot": "2027-01-02 16:45",

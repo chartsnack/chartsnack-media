@@ -99,6 +99,7 @@
 | 2026-12-31 | 96 | Max pizza pieces with straight cuts (big numbers) | 086avXbG5t0 (public 16:45) | public 16:45 (tt96, 25 s) |
 | 2026-12-31 | 97 | $1 a day since year 1 vs $1 a second for a year (money) | x5FB8kjN7dw (public 20:00) | public 20:00 (tt97, 25 s) |
 | 2027-01-01 | 98 | Sum of 1 to 100 / 1M / 1B (big numbers) | iFq4L8qx6g8 (public 16:45) | public 16:45 (tt98, 25 s) |
+| 2027-01-01 | 102 | Leap day birthdays (test: calendar) | LQS-p9n8YmM (public 20:00) | public 20:00 (tt102, 25 s) |
 Next free slot: 2027-01-06 12:00 (then 2/day: 12:00 + 19:00). (09.12–29.12 had no posts: weekly runs 08./15./22.12 did not happen.)
 
 
